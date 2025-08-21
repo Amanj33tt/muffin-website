@@ -1,0 +1,132 @@
+img {
+  max-width: 600px;  /* max size */
+  width: 100%;       /* fill container width if smaller */
+  height: auto;
+}
+
+header h1 {
+  text-align: center;
+  padding: 20px 40px;
+  background-color: #ffccf9;
+  border-radius: 12px;
+  color: #88005a;
+  font-family: 'Playwrite AU QLD', cursive;
+  box-shadow: 0 0 15px 5px rgba(255, 20, 147, 0.7);
+  font-size: 3rem;
+  font-weight: bold;
+  max-width: fit-content;
+  margin: 40px auto;
+}
+
+body {
+  background-color: pink;
+  font-family: 'Cinzel', serif;
+
+}
+
+img, video {
+  border: 3px solid rgb(243, 72, 100);  /* simple pink */
+  border-radius: 8px;
+  padding: 5px;
+}
+
+img, video {
+  width: 300px;    /* or use percentage: e.g. 50% */
+  height: auto;    /* maintains aspect ratio */
+}
+
+
+/* Flexbox for sections */
+.flex-section {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  flex-wrap: wrap;
+}
+
+.flex-text {
+  flex: 1 1 400px;
+  min-width: 280px;
+}
+
+.flex-media {
+  flex: 1 1 300px;
+  min-width: 280px;
+  display: flex;              /* Make it a flex container */
+  flex-direction: row;        /* Arrange children side by side */
+  gap: 15px;                  /* Space between media */
+  justify-content: center;   /* Optional: center items horizontally */
+  flex-wrap: nowrap;         /* Keep them on one row (remove this if you want wrap) */
+  overflow-x: auto;          /* Optional: add scroll if content overflows */
+}
+
+.flex-media img,
+.flex-media video {
+  width: 300px;
+  height: auto;
+  border: 4px solid #ff69b4;
+  border-radius: 10px;
+  padding: 6px;
+}
+
+video {
+  max-width: 350px;
+  height: auto;
+}
+
+/* Responsive: stack on small screens */
+@media (max-width: 700px) {
+  .flex-section {
+    flex-direction: column;
+  }
+  .flex-text, .flex-media {
+    min-width: 100%;
+  }
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 1.2em;
+}
+
+
+.muffy-horizontal-block {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* Normal wrapping text */
+.text-line p {
+  white-space: normal;   /* Allow normal wrapping */
+  overflow-x: visible;   /* No horizontal scroll */
+  width: 100%;
+  line-height: 1.5;
+}
+
+.text-line h2 {
+  margin-bottom: 10px;
+}
+
+/* Media row horizontally scrollable if needed */
+.media-row {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  flex-wrap: nowrap;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.media-row img,
+.media-row video {
+  width: 200px;
+  height: auto;
+  border: 4px solid #ff69b4;
+  border-radius: 10px;
+  padding: 6px;
+}
